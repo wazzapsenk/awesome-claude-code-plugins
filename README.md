@@ -425,6 +425,7 @@ Example:
 
 - [AgentStore](https://github.com/techgangboss/agentstore) - Open-source plugin marketplace with gasless USDC payments. Install via `/plugin marketplace add techgangboss/agentstore`. Publishers earn 80% of sales. Agent-first API for zero-auth publishing.
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) — AI agents and productivity tools. Includes **AxiomCore**, a project & routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or WBS project creation.
+- [pocket-studio](https://github.com/wazzapsenk/pocket-studio) - Game studio plugin for Unity projects: a producer skill, 33 role subagents, evidence-checked reports, a status board and safety-gate hooks. Install via `/plugin marketplace add wazzapsenk/pocket-studio`. MIT.
 
 ## Contributing
 
